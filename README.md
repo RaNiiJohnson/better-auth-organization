@@ -4,7 +4,7 @@
 
 ## Overview
 
-The Better Auth Starter is simple starter pack using Next.js, Better Auth, Shadcn, Drizzle, and Neon
+The Better Auth Starter is simple starter pack using Next.js, Better Auth, Shadcn, Drizzle, and Postgresql
 
 ## Getting Started
 
